@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8e1d3"/>
+      <stop offset="1" stop-color="#cfc5b0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g fill="#3b3f46">
+    <rect x="120" y="110" width="560" height="46" rx="6" opacity=".9"/>
+    <rect x="120" y="190" width="260" height="170" rx="8" opacity=".35"/>
+    <rect x="120" y="380" width="260" height="14" rx="5" opacity=".55"/>
+    <rect x="120" y="408" width="220" height="14" rx="5" opacity=".3"/>
+    <rect x="120" y="436" width="240" height="14" rx="5" opacity=".3"/>
+    <rect x="420" y="190" width="260" height="14" rx="5" opacity=".55"/>
+    <rect x="420" y="218" width="260" height="14" rx="5" opacity=".3"/>
+    <rect x="420" y="246" width="230" height="14" rx="5" opacity=".3"/>
+    <rect x="420" y="290" width="260" height="14" rx="5" opacity=".55"/>
+    <rect x="420" y="318" width="250" height="14" rx="5" opacity=".3"/>
+    <rect x="420" y="346" width="200" height="14" rx="5" opacity=".3"/>
+    <rect x="420" y="390" width="260" height="14" rx="5" opacity=".55"/>
+    <rect x="420" y="418" width="240" height="14" rx="5" opacity=".3"/>
+    <rect x="420" y="446" width="180" height="14" rx="5" opacity=".3"/>
+  </g>
+</svg>

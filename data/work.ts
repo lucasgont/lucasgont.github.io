@@ -1,4 +1,4 @@
-interface WorkInterface {
+export interface WorkItem {
     id: string
     name: string
     tagline: string
@@ -18,7 +18,7 @@ interface WorkInterface {
     For active projects, the status should be "ACTIVE" and the statusColor should be "text-nx-cyan".
 */
 
-export const work: WorkInterface[] = [
+export const work: WorkItem[] = [
     {
         id: "vivage",
         name: "VIVAGE CLINIQUE",
@@ -100,3 +100,9 @@ export const work: WorkInterface[] = [
         sourceUrl: "",
     },
 ]
+
+// https://photographer-landing-page-beryl.vercel.app/
+// https://healthcare-professional-cv-page.vercel.app/
+
+// https://learn.microsoft.com/es-es/users/lucasdevilagontijoguimares-6335/credentials/b94fdca1cd5a1883
+// https://openwebinars.net/cert/Cd9I

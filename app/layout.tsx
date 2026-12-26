@@ -24,7 +24,14 @@ export default function RootLayout({
     children: React.ReactNode
 }>) {
     return (
-        <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+        <html lang="en" data-theme="dark" suppressHydrationWarning className={`${geistSans.variable} ${geistMono.variable}`}>
+            <head>
+                <script
+                    dangerouslySetInnerHTML={ {
+                        __html: `try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}`,
+                    } }
+                />
+            </head>
             <body className="min-h-screen antialiased overflow-x-hidden">{children}</body>
         </html>
     )
