@@ -7,7 +7,11 @@ export interface Project {
     tech: string[]
     highlights: string[]
     image: string
+    images?: string[]
+    logo?: string
+    background?: string
     liveUrl?: string
+    links?: { label: string; url: string }[]
 }
 
 export const projects: Project[] = [
@@ -24,7 +28,9 @@ export const projects: Project[] = [
             "Led technical coordination: code reviews, feature planning, task definition and onboarding docs (YouTrack).",
             "Improved performance, security and SEO, and supported deployments on Render and Google Cloud.",
         ],
-        image: "/images/filmer.png",
+        image: "/images/work/filmer/filmer.gif",
+        images: [ "/images/work/filmer/filmer.gif" ],
+        logo: "/images/logos/filmer.svg",
         liveUrl: "https://www.filmer.es/",
     },
     {
@@ -38,7 +44,10 @@ export const projects: Project[] = [
             "Led the full lifecycle of a bilingual (PT/EN), 30+ page web platform, from requirements and prototyping to production.",
             "Built a dynamic treatment catalog with SEO-focused routing, and managed cloud infrastructure and costs.",
         ],
-        image: "/images/vivage.jpg",
+        image: "/images/work/vivage/1.png",
+        images: [ 1, 2, 3, 4, 5 ].map((n) => `/images/work/vivage/${ n }.png`),
+        logo: "/images/logos/vivage.png",
+        background: "#EFE8E2",
         liveUrl: "https://vivage.pt/en",
     },
     {
@@ -94,12 +103,16 @@ export const projects: Project[] = [
         name: "Earlier work",
         kind: "Web development & digital marketing",
         role: "Web Developer & Digital Marketing",
-        year: "",
+        year: "2022",
         tech: [ "Next.js", "TypeScript", "SASS" ],
         highlights: [
             "Photography landing page: Next.js site with WhatsApp booking flow, plus Instagram and Meta Ads campaigns.",
             "Doctor profile website: Bilingual (PT/EN) site built with TypeScript and SASS.",
         ],
         image: "/images/placeholders/earlier-work.svg",
+        links: [
+            { label: "Photography site", url: "https://photographer-landing-page-beryl.vercel.app/" },
+            { label: "Doctor profile site", url: "https://healthcare-professional-cv-page.vercel.app/" },
+        ],
     },
 ]

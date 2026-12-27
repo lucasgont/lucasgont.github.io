@@ -4,9 +4,9 @@ export const dynamic = 'force-static'
 
 export default function manifest(): MetadataRoute.Manifest {
     return {
-        name: 'Next.js App',
-        short_name: 'Next.js App',
-        description: 'Next.js App',
+        name: 'Lucas Gontijo',
+        short_name: 'Lucas Gontijo',
+        description: 'Lucas Gontijo',
         start_url: '/',
         display: 'standalone',
         background_color: '#fff',

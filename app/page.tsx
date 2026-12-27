@@ -1,13 +1,19 @@
-import PageHeader from "@/components/PageHeader"
-import ProjectsRow from "@/components/ProjectsRow"
-import ConditionsRoles from "@/components/ConditionsRoles"
+import Navbar from "@/app/_components/Navbar"
+import Intro from "@/app/_components/Intro"
+import Projects from "@/app/_components/Projects"
+import ConditionsRoles from "@/app/_components/ConditionsRoles"
+import Footer from "@/app/_components/Footer"
 
 export default function Home() {
     return (
-        <main className="relative z-10 mx-auto flex min-h-screen max-w-[1600px] flex-col lg:h-screen">
-            <PageHeader />
-            <ProjectsRow />
-            <ConditionsRoles />
-        </main>
+        <>
+            <Navbar />
+            <main className="mx-auto max-w-5xl px-6">
+                <Intro />
+                <Projects />
+                <ConditionsRoles />
+            </main>
+            <Footer />
+        </>
     )
 }

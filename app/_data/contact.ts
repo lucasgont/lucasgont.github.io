@@ -1,4 +1,4 @@
-export type ContactType = "github" | "linkedin" | "email"
+export type ContactType = "linkedin" | "email"
 
 export interface ContactLink {
     label: ContactType
