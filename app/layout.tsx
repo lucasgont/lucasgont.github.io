@@ -4,18 +4,18 @@ import "./globals.css"
 
 const geistSans = Geist({
     variable: "--font-geist-sans",
-    subsets: ["latin"],
+    subsets: [ "latin" ],
 })
 
 const geistMono = Geist_Mono({
     variable: "--font-geist-mono",
-    subsets: ["latin"],
+    subsets: [ "latin" ],
 })
 
 export const metadata: Metadata = {
     title: "Lucas Gontijo",
     description:
-        "Fullstack developer specialized in turning complex requirements and business needs into practical, production-ready solutions. Building with curiosity and delivering with intention.",
+        "Curious, out-of-the-box full-stack developer who turns user and business needs into working products, from first idea to production. I focus on automating and optimising systems so people can achieve more with less effort.",
 }
 
 export default function RootLayout({
@@ -24,8 +24,8 @@ export default function RootLayout({
     children: React.ReactNode
 }>) {
     return (
-        <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-            <body className="min-h-screen antialiased overflow-x-hidden">{children}</body>
+        <html lang="en" className={ `${ geistSans.variable } ${ geistMono.variable }` }>
+            <body className="min-h-screen overflow-x-hidden bg-app antialiased">{ children }</body>
         </html>
     )
 }
